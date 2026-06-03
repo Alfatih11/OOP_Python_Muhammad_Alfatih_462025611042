@@ -6,3 +6,9 @@
 2026-06-03 19:27:53.312 [info] [Activation] Git repository found, initializing review manager and pr tree view.
 2026-06-03 19:27:53.314 [info] [GitAPI] Registering git provider
 2026-06-03 19:27:53.339 [info] [GitPostCommitCommands] Trying to register post commit commands.
+2026-06-03 20:37:12.772 [info] [Authentication] Creating hub for .com
+2026-06-03 20:37:12.779 [info] [Authentication] Creating hub for .com
+2026-06-03 20:37:12.782 [info] [Authentication] Creating hub for .com
+2026-06-03 20:37:12.784 [info] [Authentication] Creating hub for .com
+2026-06-03 20:37:12.786 [info] [Authentication] Creating hub for .com
+2026-06-03 20:37:12.787 [info] [Authentication] Creating hub for .com

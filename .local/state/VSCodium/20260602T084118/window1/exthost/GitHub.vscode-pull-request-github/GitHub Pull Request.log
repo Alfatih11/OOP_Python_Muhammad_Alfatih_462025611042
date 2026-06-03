@@ -310,3 +310,56 @@
 2026-06-03 20:05:06.096 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
 2026-06-03 20:05:06.135 [info] [Review+0] No matching pull request metadata found locally for current branch main
 2026-06-03 20:05:06.146 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:10:06.157 [info] [Review+0] Polling for state change...
+2026-06-03 20:10:06.157 [info] [Review+0] Validate state in progress
+2026-06-03 20:10:06.157 [info] [Review+0] Validating state...
+2026-06-03 20:10:06.160 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:10:06.160 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:10:06.163 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:10:06.183 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:10:06.195 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:15:06.200 [info] [Review+0] Polling for state change...
+2026-06-03 20:15:06.200 [info] [Review+0] Validate state in progress
+2026-06-03 20:15:06.200 [info] [Review+0] Validating state...
+2026-06-03 20:15:06.203 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:15:06.203 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:15:06.206 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:15:06.240 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:15:06.255 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:20:06.271 [info] [Review+0] Polling for state change...
+2026-06-03 20:20:06.273 [info] [Review+0] Validate state in progress
+2026-06-03 20:20:06.273 [info] [Review+0] Validating state...
+2026-06-03 20:20:06.283 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:20:06.284 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:20:06.295 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:20:06.339 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:20:06.350 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:25:06.365 [info] [Review+0] Polling for state change...
+2026-06-03 20:25:06.366 [info] [Review+0] Validate state in progress
+2026-06-03 20:25:06.366 [info] [Review+0] Validating state...
+2026-06-03 20:25:06.379 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:25:06.380 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:25:06.391 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:25:06.432 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:25:06.442 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:30:06.452 [info] [Review+0] Polling for state change...
+2026-06-03 20:30:06.453 [info] [Review+0] Validate state in progress
+2026-06-03 20:30:06.453 [info] [Review+0] Validating state...
+2026-06-03 20:30:06.461 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:30:06.461 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:30:06.466 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:30:06.507 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:30:06.519 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:35:06.534 [info] [Review+0] Polling for state change...
+2026-06-03 20:35:06.535 [info] [Review+0] Validate state in progress
+2026-06-03 20:35:06.535 [info] [Review+0] Validating state...
+2026-06-03 20:35:06.548 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:35:06.550 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:35:06.559 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:35:06.614 [info] [Review+0] No matching pull request metadata found locally for current branch main
+2026-06-03 20:35:06.627 [info] [Review+0] No matching pull request metadata found on GitHub for current branch main
+2026-06-03 20:36:33.813 [info] [Authentication] Creating hub for .com
+2026-06-03 20:36:33.842 [warning] No remotes found. The following remotes are missing: origin, upstream
+2026-06-03 20:36:33.842 [info] [FolderRepositoryManager+0] No GitHub remotes found for folder /home/labti/Documents/lab-tes-repo
+2026-06-03 20:36:33.843 [info] [FolderRepositoryManager+0] Using in-memory cached assignable users.
+2026-06-03 20:37:04.271 [info] [Authentication] Creating hub for .com

@@ -76,22 +76,22 @@
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="https://github.com/login/device" added="2026-06-03T13:04:19.171000Z" modified="2026-06-03T13:04:19.171000Z" visited="2026-06-03T13:04:19.171000Z">
+  <bookmark href="https://github.com/login/device" added="2026-06-03T13:04:19.171000Z" modified="2026-06-03T13:36:42.119000Z" visited="2026-06-03T13:36:42.119000Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
-          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:04:19.171000Z" count="1"/>
+          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:36:42.119000Z" count="8"/>
         </bookmark:applications>
       </metadata>
     </info>
   </bookmark>
-  <bookmark href="https://github.com/settings/tokens/new?description=VSCodium%20(read:user%20repo%20user:email%20workflow)&amp;scopes=read:user,repo,user:email,workflow" added="2026-06-03T13:06:37.061000Z" modified="2026-06-03T13:06:37.061000Z" visited="2026-06-03T13:06:37.061000Z">
+  <bookmark href="https://github.com/settings/tokens/new?description=VSCodium%20(read:user%20repo%20user:email%20workflow)&amp;scopes=read:user,repo,user:email,workflow" added="2026-06-03T13:06:37.061000Z" modified="2026-06-03T13:32:18.602000Z" visited="2026-06-03T13:32:18.602000Z">
     <info>
       <metadata owner="http://freedesktop.org">
         <mime:mime-type type="application/octet-stream"/>
         <bookmark:applications>
-          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:06:37.061000Z" count="1"/>
+          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:32:18.602000Z" count="3"/>
         </bookmark:applications>
       </metadata>
     </info>

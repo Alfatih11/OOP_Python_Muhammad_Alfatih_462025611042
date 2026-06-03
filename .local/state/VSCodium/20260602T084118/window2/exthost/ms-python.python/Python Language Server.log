@@ -6,3 +6,5 @@
 
 2026-06-03 20:07:10.009 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "458"
 
+2026-06-03 20:27:31.931 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "464"
+

@@ -233,3 +233,35 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 2026-06-03 20:05:06.140 [warning] [Git][config] git config failed: Failed to execute git
 2026-06-03 20:05:06.145 [info] > git config --get --local branch.main.merge [1ms]
 2026-06-03 20:05:06.145 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:10:06.182 [info] > git config --local -l [8ms]
+2026-06-03 20:10:06.188 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-03 20:10:06.188 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:10:06.194 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-03 20:10:06.194 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:15:06.238 [info] > git config --local -l [19ms]
+2026-06-03 20:15:06.245 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-03 20:15:06.245 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:15:06.254 [info] > git config --get --local branch.main.merge [2ms]
+2026-06-03 20:15:06.254 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:20:06.338 [info] > git config --local -l [16ms]
+2026-06-03 20:20:06.344 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-03 20:20:06.344 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:20:06.349 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-03 20:20:06.349 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:25:06.430 [info] > git config --local -l [8ms]
+2026-06-03 20:25:06.436 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-03 20:25:06.436 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:25:06.441 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-03 20:25:06.441 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:30:06.505 [info] > git config --local -l [16ms]
+2026-06-03 20:30:06.512 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-03 20:30:06.512 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:30:06.518 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-03 20:30:06.518 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:35:06.612 [info] > git config --local -l [16ms]
+2026-06-03 20:35:06.620 [info] > git config --get --local branch.main.remote [2ms]
+2026-06-03 20:35:06.620 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:35:06.626 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-03 20:35:06.626 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-03 20:36:40.488 [info] > git rev-parse --show-toplevel [7ms]
+2026-06-03 20:37:05.477 [info] > git rev-parse --show-toplevel [9ms]

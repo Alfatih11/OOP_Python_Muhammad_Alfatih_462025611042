@@ -4,3 +4,4 @@
 2026-06-03 19:28:03.612 [info] Python interpreter path: /bin/python
 2026-06-03 19:28:05.051 [info] Starting Jedi language server for default.
 2026-06-03 19:38:31.676 [info] CreateEnv Trigger - Workspace not found for Untitled-1
+2026-06-03 20:37:24.921 [info] Send text to terminal: /bin/python "/home/labti/Documents/Pertemuan_7/# Parent Class.py"
