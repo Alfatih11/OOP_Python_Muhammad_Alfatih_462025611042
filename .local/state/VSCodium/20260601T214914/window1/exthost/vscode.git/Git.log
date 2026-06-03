@@ -1,0 +1,154 @@
+2026-06-01 21:49:19.190 [info] [main] Log level: Info
+2026-06-01 21:49:19.190 [info] [main] Validating found git in: "git"
+2026-06-01 21:49:19.190 [info] [main] Using git "2.54.0" from "git"
+2026-06-01 21:49:19.190 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-01 21:49:19.190 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-01 21:49:39.324 [info] > git rev-parse --show-toplevel [3ms]
+2026-06-01 21:49:39.324 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:49:42.861 [info] > git rev-parse --show-toplevel [3ms]
+2026-06-01 21:49:42.861 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:52:12.351 [info] [main] Log level: Info
+2026-06-01 21:52:12.351 [info] [main] Validating found git in: "git"
+2026-06-01 21:52:12.352 [info] [main] Using git "2.54.0" from "git"
+2026-06-01 21:52:12.352 [info] [Model][doInitialScan] Initial repository scan started
+2026-06-01 21:52:12.352 [info] > git rev-parse --show-toplevel [25ms]
+2026-06-01 21:52:12.352 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:52:12.352 [info] [Model][doInitialScan] Initial repository scan completed - repositories (0), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-06-01 21:52:12.436 [info] > git rev-parse --show-toplevel [3ms]
+2026-06-01 21:52:12.436 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:52:12.749 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-01 21:52:12.749 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:52:50.562 [info] > git rev-parse --show-toplevel [17ms]
+2026-06-01 21:52:50.562 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:53:31.917 [info] > git rev-parse --show-toplevel [9ms]
+2026-06-01 21:53:31.917 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 21:56:11.266 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-01 21:56:11.273 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [3ms]
+2026-06-01 21:56:11.296 [info] [Model][openRepository] Opened repository (path): /home/labti/Documents/lab-tes-repo
+2026-06-01 21:56:11.296 [info] [Model][openRepository] Opened repository (real path): /home/labti/Documents/lab-tes-repo
+2026-06-01 21:56:11.296 [info] [Model][openRepository] Opened repository (kind): repository
+2026-06-01 21:56:11.317 [info] > git config --get --local core.virtualfilesystem [11ms]
+2026-06-01 21:56:11.317 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 21:56:11.328 [info] > git config --get commit.template [12ms]
+2026-06-01 21:56:11.338 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 21:56:11.342 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [4ms]
+2026-06-01 21:56:11.342 [warning] [Git][getBranch] No such branch: master
+2026-06-01 21:56:11.357 [info] > git status -z -uall [10ms]
+2026-06-01 21:56:11.360 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [7ms]
+2026-06-01 21:56:11.403 [info] > git config --local -l [10ms]
+2026-06-01 21:56:11.414 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [37ms]
+2026-06-01 21:56:11.414 [warning] [Git][getBranch] No such branch: master
+2026-06-01 21:56:11.415 [error] [GitHistoryProvider][resolveHEADMergeBase] Failed to resolve merge base for master: Error: No such branch: master.
+2026-06-01 21:56:11.417 [info] > git config --get --local branch.master.remote [3ms]
+2026-06-01 21:56:11.418 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 21:56:11.422 [info] > git config --get commit.template [19ms]
+2026-06-01 21:56:11.426 [info] > git config --get --local branch.master.merge [4ms]
+2026-06-01 21:56:11.426 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 21:56:11.431 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 21:56:11.432 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [2ms]
+2026-06-01 21:56:11.432 [warning] [Git][getBranch] No such branch: master
+2026-06-01 21:56:11.440 [info] > git status -z -uall [5ms]
+2026-06-01 21:56:11.440 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-06-01 21:57:31.867 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-01 21:57:33.111 [info] > git check-ignore -v -z --stdin [1ms]
+2026-06-01 22:01:11.318 [info] > git config --local -l [1ms]
+2026-06-01 22:01:11.324 [info] > git config --get --local branch.master.remote [1ms]
+2026-06-01 22:01:11.324 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:01:11.330 [info] > git config --get --local branch.master.merge [1ms]
+2026-06-01 22:01:11.330 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:06:11.390 [info] > git config --local -l [1ms]
+2026-06-01 22:06:11.396 [info] > git config --get --local branch.master.remote [1ms]
+2026-06-01 22:06:11.396 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:06:11.402 [info] > git config --get --local branch.master.merge [2ms]
+2026-06-01 22:06:11.402 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:07:42.904 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:07:42.905 [info] > git config --get commit.template [14ms]
+2026-06-01 22:07:42.909 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-06-01 22:07:42.935 [info] > git status -z -uall [15ms]
+2026-06-01 22:07:42.936 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-06-01 22:07:42.951 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [6ms]
+2026-06-01 22:07:42.962 [info] > git config --get --local branch.main.vscode-merge-base [4ms]
+2026-06-01 22:07:42.962 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:07:42.968 [info] > git config --local -l [18ms]
+2026-06-01 22:07:42.974 [info] > git config --get --local branch.main.remote [2ms]
+2026-06-01 22:07:42.974 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:07:42.981 [info] > git reflog main --grep-reflog=branch: Created from *. [13ms]
+2026-06-01 22:07:42.983 [info] > git config --get --local branch.main.merge [3ms]
+2026-06-01 22:07:42.983 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:07:43.245 [info] > git check-ignore -v -z --stdin [1ms]
+2026-06-01 22:07:43.258 [info] > git show --textconv :index.html [5ms]
+2026-06-01 22:07:43.260 [info] > git ls-files --stage -- index.html [2ms]
+2026-06-01 22:07:43.265 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [1ms]
+2026-06-01 22:07:43.430 [info] > git blame --root --incremental e6c652cdec1896ebf3abffd0bdd79ceb078eb8ad -- index.html [1ms]
+2026-06-01 22:07:57.861 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:07:57.865 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-06-01 22:07:57.866 [info] > git config --get commit.template [11ms]
+2026-06-01 22:07:57.886 [info] > git status -z -uall [13ms]
+2026-06-01 22:07:57.887 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2026-06-01 22:08:38.611 [info] > git check-ignore -v -z --stdin [1ms]
+2026-06-01 22:08:40.608 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:08:40.634 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [4ms]
+2026-06-01 22:08:40.634 [info] > git config --get commit.template [28ms]
+2026-06-01 22:08:40.655 [info] > git status -z -uall [14ms]
+2026-06-01 22:08:40.656 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2026-06-01 22:08:40.967 [info] > git check-ignore -v -z --stdin [2ms]
+2026-06-01 22:11:11.416 [info] > git config --local -l [1ms]
+2026-06-01 22:11:11.422 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-01 22:11:11.422 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:11:11.428 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-01 22:11:11.428 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:13:54.552 [info] > git check-ignore -v -z --stdin [3ms]
+2026-06-01 22:13:54.572 [info] > git show --textconv :main.py [7ms]
+2026-06-01 22:13:54.585 [info] > git hash-object -t tree /dev/null [6ms]
+2026-06-01 22:13:54.585 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/labti/Documents/lab-tes-repo/main.py.git?%7B%22path%22%3A%22%2Fhome%2Flabti%2FDocuments%2Flab-tes-repo%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2026-06-01 22:13:54.861 [info] > git ls-files --stage -- main.py [290ms]
+2026-06-01 22:13:54.861 [warning] [GitFileSystemProvider][stat] File not found - git:/home/labti/Documents/lab-tes-repo/main.py.git?%7B%22path%22%3A%22%2Fhome%2Flabti%2FDocuments%2Flab-tes-repo%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2026-06-01 22:13:54.871 [info] > git check-ignore -v -z --stdin [5ms]
+2026-06-01 22:13:55.271 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:13:55.272 [info] > git config --get commit.template [6ms]
+2026-06-01 22:13:55.272 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1ms]
+2026-06-01 22:13:55.282 [info] > git status -z -uall [6ms]
+2026-06-01 22:13:55.283 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1ms]
+2026-06-01 22:15:34.636 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:15:34.636 [info] > git config --get commit.template [5ms]
+2026-06-01 22:15:34.637 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-06-01 22:15:34.646 [info] > git status -z -uall [5ms]
+2026-06-01 22:15:34.647 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [2ms]
+2026-06-01 22:16:11.439 [info] > git config --local -l [1ms]
+2026-06-01 22:16:11.446 [info] > git config --get --local branch.main.remote [2ms]
+2026-06-01 22:16:11.446 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:16:11.451 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-01 22:16:11.451 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:16:33.437 [info] > git rev-parse --show-toplevel [2ms]
+2026-06-01 22:16:33.437 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 22:16:33.452 [info] > git rev-parse --show-toplevel [1ms]
+2026-06-01 22:16:33.452 [info] fatal: not a git repository (or any parent up to mount point /)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-06-01 22:16:34.331 [info] [Git][getRemotes] No remotes found in the git config file
+2026-06-01 22:16:34.332 [info] > git config --get commit.template [6ms]
+2026-06-01 22:16:34.333 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [2ms]
+2026-06-01 22:16:34.343 [info] > git status -z -uall [5ms]
+2026-06-01 22:16:34.345 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [3ms]
+2026-06-01 22:21:11.486 [info] > git config --local -l [8ms]
+2026-06-01 22:21:11.492 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-01 22:21:11.492 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:21:11.498 [info] > git config --get --local branch.main.merge [2ms]
+2026-06-01 22:21:11.498 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:26:11.556 [info] > git config --local -l [1ms]
+2026-06-01 22:26:11.562 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-01 22:26:11.562 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:26:11.567 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-01 22:26:11.567 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:31:11.609 [info] > git config --local -l [1ms]
+2026-06-01 22:31:11.613 [info] > git config --get --local branch.main.remote [1ms]
+2026-06-01 22:31:11.613 [warning] [Git][config] git config failed: Failed to execute git
+2026-06-01 22:31:11.618 [info] > git config --get --local branch.main.merge [1ms]
+2026-06-01 22:31:11.618 [warning] [Git][config] git config failed: Failed to execute git

@@ -1,0 +1,30 @@
+2026-06-01 21:51:43.211 [info] Getting Manifest... ms-python.python
+2026-06-01 21:51:43.597 [info] Installing extension: ms-python.python {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"}}
+2026-06-01 21:51:43.922 [info] Getting Manifest... ms-python.vscode-python-envs
+2026-06-01 21:51:44.149 [info] Getting Manifest... ms-python.debugpy
+2026-06-01 21:51:44.371 [info] Installing extension: ms-python.vscode-python-envs {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-01 21:51:44.371 [info] Installing extension: ms-python.debugpy {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"},"installGivenVersion":false,"context":{"dependecyOrPackExtensionInstall":true}}
+2026-06-01 21:51:45.074 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/ms-python.vscode-python-envs-1.30.0-universal: ms-python.vscode-python-envs
+2026-06-01 21:51:45.226 [info] Renamed to /home/labti/.vscode-oss/extensions/ms-python.vscode-python-envs-1.30.0-universal
+2026-06-01 21:51:45.741 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/ms-python.debugpy-2026.6.0-linux-x64: ms-python.debugpy
+2026-06-01 21:51:45.781 [info] Renamed to /home/labti/.vscode-oss/extensions/ms-python.debugpy-2026.6.0-linux-x64
+2026-06-01 21:51:46.603 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/ms-python.python-2026.4.0-universal: ms-python.python
+2026-06-01 21:51:46.721 [info] Renamed to /home/labti/.vscode-oss/extensions/ms-python.python-2026.4.0-universal
+2026-06-01 21:51:46.751 [info] Extension installed successfully: ms-python.vscode-python-envs vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json
+2026-06-01 21:51:46.751 [info] Extension installed successfully: ms-python.debugpy vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json
+2026-06-01 21:51:46.751 [info] Extension installed successfully: ms-python.python vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json
+2026-06-01 21:52:49.112 [info] Getting Manifest... github.vscode-pull-request-github
+2026-06-01 21:52:49.670 [info] Installing extension: github.vscode-pull-request-github {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"}}
+2026-06-01 21:52:50.265 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/github.vscode-pull-request-github-0.146.0-universal: github.vscode-pull-request-github
+2026-06-01 21:52:50.285 [info] Renamed to /home/labti/.vscode-oss/extensions/github.vscode-pull-request-github-0.146.0-universal
+2026-06-01 21:52:50.339 [info] Extension installed successfully: github.vscode-pull-request-github vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json
+2026-06-01 21:53:06.293 [info] Getting Manifest... prettier.prettier-vscode
+2026-06-01 21:53:06.671 [info] Installing extension: prettier.prettier-vscode {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"}}
+2026-06-01 21:53:07.056 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/prettier.prettier-vscode-12.2.0-universal: prettier.prettier-vscode
+2026-06-01 21:53:07.067 [info] Renamed to /home/labti/.vscode-oss/extensions/prettier.prettier-vscode-12.2.0-universal
+2026-06-01 21:53:07.096 [info] Extension installed successfully: prettier.prettier-vscode vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json
+2026-06-01 21:53:30.769 [info] Getting Manifest... formulahendry.auto-rename-tag
+2026-06-01 21:53:31.151 [info] Installing extension: formulahendry.auto-rename-tag {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json","path":"/home/labti/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.121.03429","date":"2026-05-19T23:32:58Z"}}
+2026-06-01 21:53:31.763 [info] Extracted extension to file:///home/labti/.vscode-oss/extensions/formulahendry.auto-rename-tag-0.1.10-universal: formulahendry.auto-rename-tag
+2026-06-01 21:53:31.773 [info] Renamed to /home/labti/.vscode-oss/extensions/formulahendry.auto-rename-tag-0.1.10-universal
+2026-06-01 21:53:31.802 [info] Extension installed successfully: formulahendry.auto-rename-tag vscode-userdata:/home/labti/.vscode-oss/extensions/extensions.json

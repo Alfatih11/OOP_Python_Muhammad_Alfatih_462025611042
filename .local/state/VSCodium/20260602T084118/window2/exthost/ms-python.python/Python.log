@@ -1,0 +1,6 @@
+2026-06-03 19:28:03.530 [info] Telemetry is disabled
+2026-06-03 19:28:03.530 [info] Telemetry level is off
+2026-06-03 19:28:03.530 [info] Experiments are disabled, only manually opted experiments are active.
+2026-06-03 19:28:03.612 [info] Python interpreter path: /bin/python
+2026-06-03 19:28:05.051 [info] Starting Jedi language server for default.
+2026-06-03 19:38:31.676 [info] CreateEnv Trigger - Workspace not found for Untitled-1

@@ -1,0 +1,8 @@
+2026-06-02 08:41:24.154 [info] Telemetry is disabled
+2026-06-02 08:41:24.154 [info] Telemetry level is off
+2026-06-02 08:41:24.154 [info] Experiments are disabled, only manually opted experiments are active.
+2026-06-02 08:41:24.154 [warning] Dir "/home/labti/Documents/.pixi/envs" is not watchable (directory does not exist)
+2026-06-02 08:41:25.007 [info] Python interpreter path: /bin/python
+2026-06-02 08:41:25.310 [info] > pyenv which python
+2026-06-02 08:41:25.310 [info] cwd: .
+2026-06-02 08:41:27.318 [info] Starting Jedi language server for Documents.

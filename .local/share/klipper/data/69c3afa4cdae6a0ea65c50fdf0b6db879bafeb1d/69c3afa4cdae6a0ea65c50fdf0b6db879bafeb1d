@@ -1,0 +1,6 @@
+class QRIS:
+    def proses_bayar(self, jumlah):
+        print(f"Pembayaran Rp{jumlah} diproses menggunakan QRIS.")
+
+qris = QRIS()
+jalankan_transaksi(qris, 100000)

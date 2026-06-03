@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0" xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks" xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info">
+  <bookmark href="file:///home/labti/Documents/index.html" added="2026-06-01T14:49:39.144000Z" modified="2026-06-01T14:49:39.144000Z" visited="2026-06-01T14:49:39.144000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/html"/>
+        <bookmark:applications>
+          <bookmark:application name="org.freedesktop.impl.portal.desktop.kde" exec="/usr/lib/xdg-desktop-portal-kde %f" modified="2026-06-01T14:49:39.144000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/labti/Pictures/Screenshots/Screenshot_20260603_193629.png" added="2026-06-03T12:36:57.375000Z" modified="2026-06-03T12:40:09.273000Z" visited="2026-06-03T12:40:09.273000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.spectacle" exec="/usr/bin/spectacle %f" modified="2026-06-03T12:36:57.375000Z" count="1"/>
+        <bookmark:application name="" exec="dolphin %f" modified="2026-06-03T12:36:59.210000Z" count="1"/>
+        <bookmark:application name="org.kde.gwenview" exec="gwenview %u" modified="2026-06-03T12:37:05.264000Z" count="1"/>
+        <bookmark:application name="org.freedesktop.impl.portal.desktop.kde" exec="/usr/lib/xdg-desktop-portal-kde %f" modified="2026-06-03T12:40:09.273000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/labti/Documents/Pertemuan_7/%23%20Parent%20Class.py" added="2026-06-03T12:38:47.440000Z" modified="2026-06-03T12:38:47.440000Z" visited="2026-06-03T12:38:47.440000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/x-python"/>
+        <bookmark:applications>
+          <bookmark:application name="org.freedesktop.impl.portal.desktop.kde" exec="/usr/lib/xdg-desktop-portal-kde %f" modified="2026-06-03T12:38:47.440000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/labti/Pictures/Screenshots/Screenshot_20260603_194234.png" added="2026-06-03T12:42:45.806000Z" modified="2026-06-03T12:42:58.846000Z" visited="2026-06-03T12:42:58.846000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.spectacle" exec="/usr/bin/spectacle %f" modified="2026-06-03T12:42:45.806000Z" count="1"/>
+        <bookmark:application name="org.freedesktop.impl.portal.desktop.kde" exec="/usr/lib/xdg-desktop-portal-kde %f" modified="2026-06-03T12:42:58.846000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/labti/Pictures/Screenshots/Screenshot_20260603_195026.png" added="2026-06-03T12:50:33.086000Z" modified="2026-06-03T12:50:33.086000Z" visited="2026-06-03T12:50:33.086000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.spectacle" exec="/usr/bin/spectacle %f" modified="2026-06-03T12:50:33.086000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/labti/Pictures/Screenshots/Screenshot_20260603_195314.png" added="2026-06-03T12:53:25.205000Z" modified="2026-06-03T12:53:25.205000Z" visited="2026-06-03T12:53:25.205000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.spectacle" exec="/usr/bin/spectacle %f" modified="2026-06-03T12:53:25.205000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="https://github.com/login/device" added="2026-06-03T13:04:19.171000Z" modified="2026-06-03T13:04:19.171000Z" visited="2026-06-03T13:04:19.171000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:04:19.171000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="https://github.com/settings/tokens/new?description=VSCodium%20(read:user%20repo%20user:email%20workflow)&amp;scopes=read:user,repo,user:email,workflow" added="2026-06-03T13:06:37.061000Z" modified="2026-06-03T13:06:37.061000Z" visited="2026-06-03T13:06:37.061000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/octet-stream"/>
+        <bookmark:applications>
+          <bookmark:application name="firefox" exec="/usr/lib/firefox/firefox %u" modified="2026-06-03T13:06:37.061000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>

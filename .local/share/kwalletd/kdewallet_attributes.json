@@ -1,0 +1,15 @@
+{
+    "$fdo_created": "1780323560",
+    "$fdo_modified": "1780325359",
+    "Chromium Keys/Chromium Safe Storage": {
+        "$fdo_created": "1780325359",
+        "$fdo_mime_type": "text/plain",
+        "$fdo_modified": "1780325359",
+        "attributes": {
+            "server": "Chromium Keys",
+            "type": "plaintext",
+            "user": "Chromium Safe Storage",
+            "xdg:schema": "org.qt.keychain"
+        }
+    }
+}

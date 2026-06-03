@@ -1,0 +1,61 @@
+2026-06-01 21:49:16.854 [info] Started local extension host with pid 5680.
+2026-06-01 21:49:17.000 [info] Started initializing default profile extensions in extensions installation folder. file:///home/labti/.vscode-oss/extensions
+2026-06-01 21:49:17.415 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-01 21:49:17.675 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/labti/.vscode-oss/extensions
+2026-06-01 21:49:20.453 [info] [perf] Render performance baseline is 31ms
+2026-06-01 21:49:22.316 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-01 21:52:05.991 [warning] [lifecycle] onBeforeShutdown is taking a long time, pending operations: veto.backups
+2026-06-01 21:52:07.182 [warning] [backup tracker] suspended, ignoring dirty change event file:///home/labti/Documents/index.html 
+2026-06-01 21:52:08.268 [info] Started local extension host with pid 5982.
+2026-06-01 21:52:08.691 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-01 21:52:11.268 [info] [perf] Render performance baseline is 63ms
+2026-06-01 21:52:13.691 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-06-01 21:52:50.981 [error] [Extension Host] (node:5982) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-06-01 22:16:38.681 [error] An unknown error occurred. Please consult the log for more details.
+2026-06-01 22:40:01.145 [error] Cannot read properties of undefined (reading 'then'): TypeError: Cannot read properties of undefined (reading 'then')
+    at dFt.setDimensions (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3604:592)
+    at mM._updatePtyDimensions (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3608:3459)
+    at eQi._resizeBothCallback (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3604:34335)
+    at eQi.resize (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3604:15150)
+    at mM._resize (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3608:3234)
+    at mM.setVisible (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3607:7192)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3604:29375)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3386)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3723)
+    at wio.triggerConfigurationChange (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4530:63465)
+    at wio.onDefaultConfigurationChanged (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4530:54183)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4530:40880)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3386)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3723)
+    at X9e.onDidUpdateConfiguration (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4529:2771)
+    at X9e.onDidUpdateConfiguration (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4530:15796)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4529:2485)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3386)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3723)
+    at Kws.updateConfigurations (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:58:21715)
+    at Vyi (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:652:1475)
+    at oWt._updateConfiguration (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3713:15657)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3713:15215)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3616)
+    at Cms._fn (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:667:39041)
+    at Cms.dispose (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:27:1327)
+    at Je (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:27:750)
+    at iS.clear (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:27:1645)
+    at iS.dispose (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:27:1555)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3604:30961)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3386)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3723)
+    at mM.dispose (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3607:5575)
+    at Nb._onWillShutdown (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3609:48707)
+    at qme.value (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:3609:38039)
+    at A._deliver (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3295)
+    at A._deliverQueue (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3386)
+    at A.fire (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:29:3723)
+    at _5t.handleWillShutdown (vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4536:15804)
+    at vscode-file://vscode-app/usr/share/vscodium/resources/app/out/vs/workbench/workbench.desktop.main.js:4536:14571

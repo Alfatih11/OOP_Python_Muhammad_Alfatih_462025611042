@@ -1,0 +1,57 @@
+2026-06-01 21:51:47.879 [info] Telemetry is disabled
+2026-06-01 21:51:47.879 [info] Telemetry level is off
+2026-06-01 21:51:47.879 [info] Experiments are disabled, only manually opted experiments are active.
+2026-06-01 21:51:47.930 [info] Starting Environment refresh
+2026-06-01 21:51:47.930 [info] Searching for interpreters in posix paths locator
+2026-06-01 21:51:47.940 [info] Searching for pyenv environments
+2026-06-01 21:51:47.940 [info] Searching for conda environments
+2026-06-01 21:51:47.941 [info] Searching for global virtual environments
+2026-06-01 21:51:47.941 [info] Searching for custom virtual environments
+2026-06-01 21:51:47.944 [info] pyenv is not installed
+2026-06-01 21:51:47.944 [info] Finished searching for pyenv environments: 13 milliseconds
+2026-06-01 21:51:47.944 [info] Finished searching for custom virtual envs: 11 milliseconds
+2026-06-01 21:51:47.950 [info] > conda info --json
+2026-06-01 21:51:47.960 [info] Finished searching for global virtual envs: 28 milliseconds
+2026-06-01 21:51:47.984 [info] Found: /bin/python --> /bin/python3.14
+2026-06-01 21:51:47.986 [info] Found: /bin/python3 --> /bin/python3.14
+2026-06-01 21:51:47.986 [info] Found: /bin/python3.14 --> /bin/python3.14
+2026-06-01 21:51:48.019 [info] Found: /sbin/python --> /sbin/python3.14
+2026-06-01 21:51:48.019 [info] Found: /sbin/python3 --> /sbin/python3.14
+2026-06-01 21:51:48.019 [info] Found: /sbin/python3.14 --> /sbin/python3.14
+2026-06-01 21:51:48.025 [info] Found: /usr/bin/python --> /usr/bin/python3.14
+2026-06-01 21:51:48.025 [info] Found: /usr/bin/python3 --> /usr/bin/python3.14
+2026-06-01 21:51:48.026 [info] Found: /usr/bin/python3.14 --> /usr/bin/python3.14
+2026-06-01 21:51:48.063 [info] Found: /usr/sbin/python --> /usr/sbin/python3.14
+2026-06-01 21:51:48.063 [info] Found: /usr/sbin/python3 --> /usr/sbin/python3.14
+2026-06-01 21:51:48.063 [info] Found: /usr/sbin/python3.14 --> /usr/sbin/python3.14
+2026-06-01 21:51:48.106 [info] > /bin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-06-01 21:51:48.135 [info] > /sbin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-06-01 21:51:48.187 [info] Finished searching for interpreters in posix paths locator: 258 milliseconds
+2026-06-01 21:51:48.201 [info] Environments refresh paths discovered (event): 273 milliseconds
+2026-06-01 21:51:48.201 [info] Environments refresh paths discovered: 273 milliseconds
+2026-06-01 21:51:48.443 [info] > /usr/bin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-06-01 21:51:48.451 [info] > /usr/sbin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-06-01 21:51:48.506 [info] Environments refresh finished (event): 578 milliseconds
+2026-06-01 21:51:48.515 [info] Environment refresh took 588 milliseconds
+2026-06-01 21:51:48.553 [info] Python interpreter path: /bin/python
+2026-06-01 21:51:49.944 [info] Starting Jedi language server for default.
+2026-06-01 21:52:12.351 [info] Telemetry is disabled
+2026-06-01 21:52:12.351 [info] Telemetry level is off
+2026-06-01 21:52:12.351 [info] Experiments are disabled, only manually opted experiments are active.
+2026-06-01 21:52:12.351 [warning] Dir "/home/labti/Documents/.pixi/envs" is not watchable (directory does not exist)
+2026-06-01 21:52:12.386 [info] Starting Environment refresh
+2026-06-01 21:52:12.405 [info] > hatch env show --json
+2026-06-01 21:52:12.405 [info] cwd: .
+2026-06-01 21:52:12.427 [info] Python interpreter path: /bin/python
+2026-06-01 21:52:12.441 [info] Starting Environment refresh
+2026-06-01 21:52:12.463 [info] > /bin/python -I ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/get_output_via_markers.py ~/.vscode-oss/extensions/ms-python.python-2026.4.0-universal/python_files/interpreterInfo.py
+2026-06-01 21:52:12.463 [info] Environments refresh paths discovered: 78 milliseconds
+2026-06-01 21:52:12.468 [info] Environments refresh paths discovered: 27 milliseconds
+2026-06-01 21:52:12.527 [info] Environments refresh finished (event): 142 milliseconds
+2026-06-01 21:52:12.528 [info] Environments refresh finished (event): 86 milliseconds
+2026-06-01 21:52:12.531 [info] Environment refresh took 147 milliseconds
+2026-06-01 21:52:12.533 [info] Environment refresh took 92 milliseconds
+2026-06-01 21:52:12.548 [info] > pyenv which python
+2026-06-01 21:52:12.548 [info] cwd: .
+2026-06-01 21:52:13.358 [info] Starting Jedi language server for Documents.
+2026-06-01 22:15:33.615 [info] CreateEnv Trigger - Skipping for /home/labti/Documents/lab-tes-repo/main.py
